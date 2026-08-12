@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartNest - LED Bulbs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+    
+
+.led-products {
+    padding: 60px 8%;
+    background: #eef5f8;
+}
+
+.led-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+
+.led-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.led-card:hover {
+    transform: translateY(-8px);
+}
+
+
+
+.led-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+.led-card h2 {
+    font-size: 24px;
+    margin: 18px 0 10px;
+    color: #222;
+}
+
+
+
+.led-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+
+
+.led-card h3 {
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+
+
+.led-card button {
+    border: none;
+    background: #202020;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.led-card button:hover {
+    background: #555;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .led-container {
+        grid-template-columns: 1fr;
+    }
+
+    .led-products {
+        padding: 40px 6%;
+    }
+
+    .led-card img {
+        height: 230px;
+    }
+}
+
+.page-heading{
+     text-align: center;
+    padding: 70px 20px;
+    background: #eef5f8;
+}
+    </style>
+</head>
+
+<body>
+
+   <header>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">
+      SmartNest
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="pro.html">Products</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="cat.html">categories</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+</header>
+
+
+
+    
+    <section class="page-heading">
+        <h1>Smart Security Camera</h1>
+
+        
+    </section>
+
+
+   
+    <section class="led-products">
+
+        <div class="led-container">
+
+            
+            <div class="led-card">
+
+                <img src="c1.jpg" alt="Smart LED Bulb">
+
+                <h3>Indoor Smart Camera</h3>
+        <p>Clear and reliable monitoring for your indoor spaces.</p>
+        <h4>₹2,499</h4>
+
+                <a href="order.html" class="btn"><button>Shop Now</button></a>
+            </div>
+
+
+           
+            <div class="led-card">
+
+                <img src="c2.jpg" alt="RGB Smart Bulb">
+
+                <h3>Outdoor Smart Camera</h3>
+        <p>Weather-resistant security for outdoor areas and security.</p>
+        <h4>₹3,499</h4>
+<<a href="order.html" class="btn"><button>Shop Now</button></a>
+
+            </div>
+
+
+           
+            <div class="led-card">
+                <img src="c3.jpg" alt="RGB Smart Bulb">
+
+                  <h3>360° Smart Camera</h3>
+        <p>Wide-angle coverage for complete home monitoring.</p>
+        <h4>₹3,999</h4>
+
+               <a href="order.html" class="btn"><button>Shop Now</button></a>
+            </div>
+
+
+           
+            <div class="led-card">
+
+                <img src="c4.jpg" alt="Color LED Bulb">
+
+                  <h3>Wi-Fi Security Camera</h3>
+        <p>Stay connected to your home from anywhere.</p>
+        <h4>₹2,799</h4>
+
+                <a href="order.html" class="btn"><button>Shop Now</button></a>
+
+            </div>
+
+
+            <div class="led-card">
+
+                <img src="c5.jpg" alt="WiFi LED Bulb">
+
+                 <h3>Night Vision Camera</h3>
+        <p>Smart monitoring with clear low-light visibility.</p>
+        <h4>₹3,299</h4>
+
+                <a href="order.html" class="btn"><button>Shop Now</button></a>
+            </div>
+
+
+
+            <div class="led-card">
+
+                <img src="c6.jpg" alt="Premium LED Bulb">
+
+                  <h3>Premium Security Camera</h3>
+        <p>Advanced protection with smart home features.</p>
+        <h4>₹4,499</h4>
+
+                <a href="order.html" class="btn"><button>Shop Now</button></a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+<footer class="footer-box">
+<div class="container">
+<div class="row">
+
+<div class="col-md-4">
+<h4>Products</h4>
+<p><a href="led.html" class="btn1"> Smart LED 
+</a></p>
+<p><a href="cam.html" class="btn1">Smart Camera
+</a></p>
+<p><a href="spk.html" class="btn1">Smart Speaker
+</a></p>
+
+</div>
+
+<div class="col-md-3">
+<h4>Links</h4>
+<p><a href="index.html" class="btn1">Home</a></p>
+<p><a href="about.html"class="btn1">About</a></p>
+<p><a href="contact.html" class="btn1">Contact</a></p>
+</div>
+
+<div class="col-md-2">
+<h4>Get in Touch
+</h4>
+<br>
+<p>📞 +91 9080543560</p>
+
+<p>✉️   SmartNest@gamil.com</p>
+</div>
+
+
+
+
+
+        <h2 class="text-warning">SmartNest</h2>
+        <p>Smart technology for a smarter lifestyle.</p>
+        <p class="mb-0">© 2026 SmartNest. All Rights Reserved.</p>
+
+</div>
+</div>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
